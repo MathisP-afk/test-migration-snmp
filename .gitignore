@@ -23,6 +23,7 @@ ssl/*.pem
 # IDE
 .vscode/
 .idea/
+.claude/
 
 # OS
 Thumbs.db
