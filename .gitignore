@@ -25,6 +25,9 @@ ssl/*.pem
 .idea/
 .claude/
 
+# Documentation detaillee (generee, locale uniquement)
+**/DOCUMENTATION.md
+
 # OS
 Thumbs.db
 .DS_Store
